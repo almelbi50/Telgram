@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-03",
+ "last_post_date": "2026-12-05",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -196,6 +196,13 @@
    "section": "tools",
    "message_id": 224,
    "url": "https://phy-lab.com/simulation-of-electrical-circuits/"
+  },
+  "4831": {
+   "date": "2026-12-05T01:44:04+03:00",
+   "type": "new",
+   "section": "labs",
+   "message_id": 225,
+   "url": "https://phy-lab.com/maxwells-wheel/"
   }
  },
  "legacy_urls": [
