@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-05",
+ "last_post_date": "2026-12-06",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -203,6 +203,13 @@
    "section": "labs",
    "message_id": 225,
    "url": "https://phy-lab.com/maxwells-wheel/"
+  },
+  "4879": {
+   "date": "2026-12-06T01:28:12+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 226,
+   "url": "https://phy-lab.com/young-double-slit/"
   }
  },
  "legacy_urls": [
