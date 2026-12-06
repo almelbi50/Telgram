@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-06",
+ "last_post_date": "2026-12-07",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -210,6 +210,13 @@
    "section": "horizons",
    "message_id": 226,
    "url": "https://phy-lab.com/young-double-slit/"
+  },
+  "4876": {
+   "date": "2026-12-07T01:29:15+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 227,
+   "url": "https://phy-lab.com/maluss-law-of-polarization/"
   }
  },
  "legacy_urls": [
