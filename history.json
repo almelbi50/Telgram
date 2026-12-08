@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-07",
+ "last_post_date": "2026-12-08",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -217,6 +217,13 @@
    "section": "horizons",
    "message_id": 227,
    "url": "https://phy-lab.com/maluss-law-of-polarization/"
+  },
+  "281": {
+   "date": "2026-12-08T07:38:09+03:00",
+   "type": "archive",
+   "section": "devices",
+   "message_id": 228,
+   "url": "https://phy-lab.com/%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d9%82%d9%8a%d8%a7%d8%b3-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d9%86%d8%a7%d8%b7%d9%8a%d8%b3%d9%8a/"
   }
  },
  "legacy_urls": [
