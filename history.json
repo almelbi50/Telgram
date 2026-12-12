@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-11",
+ "last_post_date": "2026-12-12",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -245,6 +245,13 @@
    "section": "tools",
    "message_id": 231,
    "url": "https://phy-lab.com/x-ray-diffraction/"
+  },
+  "646": {
+   "date": "2026-12-12T10:50:49+03:00",
+   "type": "archive",
+   "section": "labs",
+   "message_id": 232,
+   "url": "https://phy-lab.com/ohms-law/"
   }
  },
  "legacy_urls": [
