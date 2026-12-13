@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-12",
+ "last_post_date": "2026-12-13",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -252,6 +252,13 @@
    "section": "labs",
    "message_id": 232,
    "url": "https://phy-lab.com/ohms-law/"
+  },
+  "363": {
+   "date": "2026-12-13T09:55:10+03:00",
+   "type": "archive",
+   "section": "devices",
+   "message_id": 233,
+   "url": "https://phy-lab.com/i-measuring-amplifier-d/"
   }
  },
  "legacy_urls": [
