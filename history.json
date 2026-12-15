@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-14",
+ "last_post_date": "2026-12-15",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -266,6 +266,13 @@
    "section": "horizons",
    "message_id": 234,
    "url": "https://phy-lab.com/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%83%d9%85%d9%8a-%d8%ab%d9%88%d8%b1%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a2%d9%84%d9%8a%d8%a9-%d8%aa%d9%84%d9%81-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86/"
+  },
+  "4828": {
+   "date": "2026-12-15T15:12:58+03:00",
+   "type": "new",
+   "section": "tools",
+   "message_id": 235,
+   "url": "https://phy-lab.com/raman-spectrum-analyzer-a-free-tool-for-fitting-spectral-bands-with-the-error-of-every-result/"
   }
  },
  "legacy_urls": [
