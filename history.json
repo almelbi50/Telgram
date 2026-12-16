@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-15",
+ "last_post_date": "2026-12-16",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -273,6 +273,13 @@
    "section": "tools",
    "message_id": 235,
    "url": "https://phy-lab.com/raman-spectrum-analyzer-a-free-tool-for-fitting-spectral-bands-with-the-error-of-every-result/"
+  },
+  "5004": {
+   "date": "2026-12-16T10:28:47+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 236,
+   "url": "https://phy-lab.com/14-12/"
   }
  },
  "legacy_urls": [
