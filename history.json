@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-18",
+ "last_post_date": "2026-12-19",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -294,6 +294,13 @@
    "section": "tools",
    "message_id": 243,
    "url": "https://phy-lab.com/doi-reference/"
+  },
+  "5100": {
+   "date": "2026-12-19T00:13:59+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 244,
+   "url": "https://phy-lab.com/booming-dunes/"
   }
  },
  "legacy_urls": [
