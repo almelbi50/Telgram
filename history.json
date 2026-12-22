@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-22",
+ "last_post_date": "2026-12-23",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -322,6 +322,13 @@
    "section": "horizons",
    "message_id": 247,
    "url": "https://phy-lab.com/kamal-al-din-al-farisi/"
+  },
+  "4210": {
+   "date": "2026-12-23T00:02:06+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 248,
+   "url": "https://phy-lab.com/banu-musa/"
   }
  },
  "legacy_urls": [
