@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-25",
+ "last_post_date": "2026-12-26",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -343,6 +343,13 @@
    "section": "horizons",
    "message_id": 254,
    "url": "https://phy-lab.com/ali-mostafa-mosharafa/"
+  },
+  "4306": {
+   "date": "2026-12-26T00:59:19+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 255,
+   "url": "https://phy-lab.com/abdus-salam/"
   }
  },
  "legacy_urls": [
