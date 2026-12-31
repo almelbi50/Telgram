@@ -1,5 +1,5 @@
 {
- "last_post_date": "2026-12-31",
+ "last_post_date": "2027-01-01",
  "posts": {
   "4391": {
    "date": "2026-11-06T00:34:37+03:00",
@@ -385,6 +385,13 @@
    "section": "horizons",
    "message_id": 260,
    "url": "https://phy-lab.com/rydberg-bohr/"
+  },
+  "5236": {
+   "date": "2027-01-01T00:32:28+03:00",
+   "type": "new",
+   "section": "horizons",
+   "message_id": 261,
+   "url": "https://phy-lab.com/lorentz/"
   }
  },
  "legacy_urls": [
